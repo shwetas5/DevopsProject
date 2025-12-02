@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-02T12:07:09 IST" name="AmazonSuite" finished-at="2025-12-02T12:07:17 IST" duration-ms="8240">
+    <groups>
+    </groups>
+    <test started-at="2025-12-02T12:07:09 IST" name="ChromeTest" finished-at="2025-12-02T12:07:15 IST" duration-ms="5964">
+      <class name="AmazonTest">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:AmazonTest@36902638]" started-at="2025-12-02T12:07:09 IST" name="setup" finished-at="2025-12-02T12:07:13 IST" duration-ms="4142" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="amazonSearchTest()[pri:0, instance:AmazonTest@36902638]" started-at="2025-12-02T12:07:13 IST" name="amazonSearchTest" finished-at="2025-12-02T12:07:14 IST" duration-ms="1626" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- amazonSearchTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:AmazonTest@36902638]" started-at="2025-12-02T12:07:14 IST" name="tearDown" finished-at="2025-12-02T12:07:15 IST" duration-ms="144" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- AmazonTest -->
+    </test> <!-- ChromeTest -->
+    <test started-at="2025-12-02T12:07:09 IST" name="EdgeTest" finished-at="2025-12-02T12:07:15 IST" duration-ms="5973">
+      <class name="AmazonTest">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:AmazonTest@7c7a06ec]" started-at="2025-12-02T12:07:09 IST" name="setup" finished-at="2025-12-02T12:07:13 IST" duration-ms="4544" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="amazonSearchTest()[pri:0, instance:AmazonTest@7c7a06ec]" started-at="2025-12-02T12:07:13 IST" name="amazonSearchTest" finished-at="2025-12-02T12:07:14 IST" duration-ms="1228" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- amazonSearchTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:AmazonTest@7c7a06ec]" started-at="2025-12-02T12:07:14 IST" name="tearDown" finished-at="2025-12-02T12:07:15 IST" duration-ms="154" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- AmazonTest -->
+    </test> <!-- EdgeTest -->
+    <test started-at="2025-12-02T12:07:09 IST" name="FirefoxTest" finished-at="2025-12-02T12:07:17 IST" duration-ms="8240">
+      <class name="AmazonTest">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:AmazonTest@776aec5c]" started-at="2025-12-02T12:07:09 IST" name="setup" finished-at="2025-12-02T12:07:15 IST" duration-ms="6322" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="amazonSearchTest()[pri:0, instance:AmazonTest@776aec5c]" started-at="2025-12-02T12:07:15 IST" name="amazonSearchTest" finished-at="2025-12-02T12:07:16 IST" duration-ms="1089" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- amazonSearchTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:AmazonTest@776aec5c]" started-at="2025-12-02T12:07:16 IST" name="tearDown" finished-at="2025-12-02T12:07:17 IST" duration-ms="783" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- AmazonTest -->
+    </test> <!-- FirefoxTest -->
+  </suite> <!-- AmazonSuite -->
+</testng-results>
